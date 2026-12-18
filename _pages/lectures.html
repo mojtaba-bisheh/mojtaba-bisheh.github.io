@@ -1,0 +1,15 @@
+---
+layout: archive
+title: "Guest lectures"
+permalink: /lectures/
+author_profile: true
+---
+
+<p>Invited guest lectures on lattice-based and post-quantum cryptography for university cryptography courses. More on my <a href="https://www.youtube.com/@mojtababishehniasar9028" style="color:#0645AD;">YouTube channel</a>.</p>
+
+{% for l in site.data.lectures %}
+<h2>{{ l.title }}</h2>
+<p>{% if l.host %}<i>{{ l.host }}</i>, {% endif %}{{ l.date }}. [<a href="{{ l.video }}" style="color:#0645AD;">Video</a>]</p>
+{% assign vid = l.video | split: "v=" | last %}
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/{{ vid }}" title="{{ l.title }}" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="max-width:100%;"></iframe>
+{% endfor %}

@@ -1,0 +1,74 @@
+---
+---
+
+/*
+ *    Minimal Mistakes Jekyll Theme
+ *
+ *  - Michael Rose
+ *  - mademistakes.com
+ *  - https://twitter.com/mmistakes
+ *
+*/
+
+@import "vendor/breakpoint/breakpoint"; // media query mixins
+@import "variables";
+@import "mixins";
+@import "vendor/susy/susy";
+
+@import "reset";
+@import "base";
+
+@import "utilities";
+@import "animations";
+@import "tables";
+@import "buttons";
+@import "notices";
+@import "masthead";
+@import "navigation";
+@import "footer";
+@import "syntax";
+
+@import "forms";
+
+@import "page";
+@import "archive";
+@import "sidebar";
+
+@import "vendor/font-awesome/font-awesome";
+@import "vendor/magnific-popup/magnific-popup";
+@import "print";
+/* Home page feature cards */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1em;
+  margin: 1.2em 0 1.5em;
+}
+.feature-card {
+  border: 1px solid #e3e6ea;
+  border-top: 4px solid #0645AD;
+  border-radius: 6px;
+  padding: 0.9em 1em 0.6em;
+  background: #fafbfc;
+  font-size: 0.85em;
+  h3 { margin: 0 0 0.2em; font-size: 1.25em; }
+  h3 a { text-decoration: none; }
+  p { margin: 0 0 0.6em; }
+  .feature-tag { font-weight: bold; color: #555; text-transform: uppercase; font-size: 0.75em; letter-spacing: 0.04em; }
+  .feature-links { font-size: 0.9em; }
+}
+.lead-hook { font-size: 1.2em; font-weight: 600; color: #333; border-left: 4px solid #0645AD; padding-left: 0.7em; }
+.feature-card a { color: #0645AD; }
+
+/* Consistent link color in page content */
+.page__content a { color: #0645AD; }
+
+/* Home page stat strip */
+.stat-strip { display: flex; flex-wrap: wrap; gap: 0.8em; margin: 1em 0 1.4em; }
+.stat-strip .stat {
+  flex: 1 1 150px; text-decoration: none; border: 1px solid #e3e6ea; border-radius: 6px;
+  padding: 0.6em 0.9em; background: #fafbfc; color: #333;
+}
+.stat-strip .stat:hover { border-color: #0645AD; }
+.stat-num { display: block; font-size: 1.8em; font-weight: 700; color: #0645AD; line-height: 1.1; }
+.stat-label { display: block; font-size: 0.8em; color: #555; }
